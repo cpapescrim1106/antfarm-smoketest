@@ -1,0 +1,16 @@
+# Progress Log
+Run: 669ea947-208f-4c7c-9a69-ef47a598fac2
+Task: Repo: /home/chris/clawd/sandbox/antfarm-smoketest. Task: add HELLO.md with text hello from antfarm smoke test. Keep build/test passing.
+Started: 2026-02-20 07:22 EST
+
+## Codebase Patterns
+- This smoke-test repo encodes checks in npm scripts (build/test/typecheck), so story-specific validation can be added directly to scripts.
+
+---
+
+## 2026-02-20 07:22 EST - US-001: Add HELLO.md with smoke test message
+- Implemented HELLO.md at repository root with exact required content.
+- Updated npm test script to assert HELLO.md exists with exact expected text and output test-ok.
+- Files changed: HELLO.md, package.json, progress-669ea947-208f-4c7c-9a69-ef47a598fac2.txt
+- **Learnings:** For this repo, acceptance checks are lightweight and script-driven; adding invariant checks in npm scripts is the expected pattern.
+---
